@@ -1,31 +1,23 @@
 {
     "users": {
         "1": {
-            "name": "John Doe",
-            "email": "doe@example.com",
+            "name": "toto",
+            "email": "toto@gmail.com",
             "password": "passer123",
-            "role": "Etudiant"
+            "role": "ETUDIANT",
+            "account": 0
         },
         "2": {
-            "name": "Gassama Jobe",
-            "email": "jobe@example.com",
+            "name": "tata",
+            "email": "tata@gmail.com",
             "password": "passer123",
-            "role": "Admin"
+            "role": "ADMIN"
         },
         "3": {
-            "name": "Bolo",
-            "email": "bolo@dlfjdsk.com",
-            "password": "12345",
-            "role": "Etudiant"
-        }
-    },
-    "courses": {
-        "1": {
-            "title": "Python pour les nuls",
-            "content": "voici le contenu du cours de python...",
-            "price": 1500,
-            "prof_email": "toto@example.com",
-            "enrolled_students": []
+            "name": "titi",
+            "email": "titi@gmail.com",
+            "password": "passer123",
+            "role": "PROFESSEUR"
         }
     }
 }

@@ -1,6 +1,6 @@
 from database.db import db
 class Course:
-    def __init__(self, title, content, price, prof_email):
+    def __init__(self, title:str, content:str, price:int, prof_email:str)->None:
         self.title = title
         self.content = content
         self.price = price

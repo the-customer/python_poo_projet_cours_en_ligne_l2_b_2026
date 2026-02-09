@@ -1,4 +1,4 @@
 from models.user import User
 class Prof(User):
     def __init__(self, name, email, password):
-        super().__init__(name, email, password, role="Professeur")
+        super().__init__(name, email, password, role="PROFESSEUR")
